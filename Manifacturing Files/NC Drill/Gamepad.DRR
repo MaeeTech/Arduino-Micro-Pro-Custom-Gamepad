@@ -1,0 +1,21 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: Gamepad.PcbDoc   12/9/2026  9:24:33 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : Gamepad.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      30mil (0.75mm)                                            Round             2         PTH        0.28inch (7.00mm)
+T2      35mil (0.889mm)                                           Round             12        PTH        5.09inch (129.28mm)
+T3      35mil (0.9mm)                                             Round             8         PTH        4.26inch (108.11mm)
+T4      39mil (1mm)                                               Round             48        PTH        22.84inch (580.09mm)
+T5      40mil (1.02mm)                                            Round             24        PTH        4.32inch (109.82mm)
+T6      48mil (1.21mm)                                            Round             2         PTH        0.10inch (2.54mm)
+T7      51mil (1.295mm)                                           Round             8         PTH        5.59inch (142.05mm)
+T8      55mil (1.397mm)                                           Round             8         PTH        5.75inch (146.09mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              112
+
+Total Processing Time (hh:mm:ss) : 00:00:00
