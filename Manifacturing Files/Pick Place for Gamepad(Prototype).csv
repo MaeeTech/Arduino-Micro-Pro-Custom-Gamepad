@@ -1,0 +1,33 @@
+Altium Designer Pick and Place Locations
+D:\Altium Projects\GameController\Project Outputs for Free Documents\Pick Place\Pick Place for Gamepad(Prototype).csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       09/12/26
+Time:       09:18
+Revision:   Not in VersionControl
+Variant:    Prototype
+Units used: mil
+
+"Designator","Comment","Layer","Footprint","Center-X(mil)","Center-Y(mil)","Rotation","Description"
+"RV2","COM-09032","TopLayer","XDCR_COM-09032_-_DUPLICATE","3989.670","1324.092","90","Thumb Joystick"
+"RV1","COM-09032","TopLayer","XDCR_COM-09032_-_DUPLICATE","1035.000","2250.000","90","Thumb Joystick"
+"SW10","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","4625.000","2110.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW9","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","1475.000","1100.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW8","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","5000.000","2420.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW7","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","4265.000","2420.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW6","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","1095.000","785.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW5","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","710.000","1100.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW4","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","4625.000","2730.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW3","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","1095.000","1405.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW2","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","3281.811","2135.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"SW1","TS02-66-60-BK-260-SCR-D","TopLayer","SW_TS02-66-60-BK-260-SCR-D","1940.000","2135.000","0","Switch Tactile OFF (ON) SPST Round Button PC Pins 0.05A 12VDC 60000Cycles 2.6N Thru-Hole Bag"
+"S4","431256031726","TopLayer","4312560317X6","625.000","3100.000","180","Tactile Switch SPST-NO Side Actuated Through Hole, Right Angle"
+"S3","431256031726","TopLayer","4312560317X6","4708.583","3130.787","180","Tactile Switch SPST-NO Side Actuated Through Hole, Right Angle"
+"S2","431256031726","TopLayer","4312560317X6","210.000","3425.000","180","Tactile Switch SPST-NO Side Actuated Through Hole, Right Angle"
+"S1","431256031726","TopLayer","4312560317X6","5130.000","3425.000","180","Tactile Switch SPST-NO Side Actuated Through Hole, Right Angle"
+"R1","4-1623927-9","TopLayer","RESAD700W45L350D185","2615.000","1065.000","0","Through Hole Carbon Film Resistor, Cfr Series, 220 Ohm, 250 Mw, - 5%, 200 V, Axial Leaded"
+"J2","Conn_01x12_Pin","TopLayer","61301211821","2916.811","2180.000","90","WR-PHD 2.54 MM SOCKET HEADER 12"
+"J1","Conn_01x12_Pin","TopLayer","61301211821","2305.000","2180.000","90","WR-PHD 2.54 MM SOCKET HEADER 12"
+"D1","L08R5000Q1","TopLayer","LEDRD254W57D500H1070","2615.000","1315.000","0","LED, 5MM, ORANGE; LED Colour: Orange; LED Mounting: Through Hole; LED Case Size: T-1 3/4 (5mm); Forward Current If: 30mA; Forward Voltage: 2.1V; Wavelength Typ: 635nm; Luminous Intensity: 4.3mcd; Viewing Angle: 68°; Lens Shape: Round; Product Range: -; A"
