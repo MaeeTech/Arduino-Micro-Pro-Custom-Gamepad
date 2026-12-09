@@ -4,17 +4,14 @@ Design and Development of a Custom USB Game Controller Based on Arduino Pro Micr
 
 ## Prototype Demonstration
 
-A working prototype of the game controller was assembled and tested on a breadboard.
+Protorype Photo:
+<img width="1086" height="1448" alt="file_00000000cb4882109a8723bbbf73351a" src="https://github.com/user-attachments/assets/5565c86d-4881-438e-a0ff-aa3cd16164ba" />
+
 
 To see a demonstration of some of the game controller's functionality, watch the following Instagram Reel:
 
 **[Watch the Game Controller Demo on Instagram](https://www.instagram.com/reel/De8czSCtRBP/)**
 
-### Prototype Photo
-
-The following image shows the physical prototype assembled on a breadboard.
-
-![Game Controller Prototype](Images/Prototype.jpg)
 
 ## PCB Manufacturing Status
 
